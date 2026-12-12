@@ -53,6 +53,21 @@ npm install edoreczenia
 
 The package is ESM-only and ships its own type definitions.
 
+## CLI
+
+This fork adds the `edoreczenia` CLI (via `bin/edoreczenia.mjs`), storing sessions encrypted with AES-256-GCM at `~/.config/edoreczenia/session.enc` backed by macOS Keychain (`edoreczenia` / `session-key`).
+
+```sh
+edoreczenia login          # Sign in via mObywatel QR (inline in Ghostty/Kitty or Preview)
+edoreczenia list           # Metadata-only inbox listing (never opens messages)
+edoreczenia read <id>      # Respects receipt guard; pass --ack to open unopened messages
+edoreczenia download <id>  # Downloads attachments or --archive ZIP
+edoreczenia search <query> # Search public entities or ADE registry
+edoreczenia send --to <ADE> --subject "..." --text "..."
+```
+
+Run `edoreczenia --help` for all commands and flags.
+
 ## Quick start
 
 ```ts

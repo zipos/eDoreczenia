@@ -1,6 +1,6 @@
 {
     "name": "edoreczenia",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "Unofficial e-Doręczenia (edoreczenia.gov.pl) client with login.gov.pl / mObywatel QR sign-in",
     "license": "MIT",
     "repository": {
@@ -22,8 +22,12 @@
         "./package.json": "./package.json"
     },
     "files": [
-        "dist"
+        "dist",
+        "bin"
     ],
+    "bin": {
+        "edoreczenia": "./bin/edoreczenia.mjs"
+    },
     "sideEffects": false,
     "engines": {
         "node": ">=20"
